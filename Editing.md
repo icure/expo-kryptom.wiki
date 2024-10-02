@@ -95,7 +95,9 @@ Pod::Spec.new do |s|
   # [...]
 ```
 
-Make sure that the files inside the framework are NOT included as sources of the pod. The default configuration includes a line:
+> [!CAUTION]
+> Make sure that the files inside the framework are NOT included as sources of the pod. The default configuration includes a line:
+
 
 ```podspec
 Pod::Spec.new do |s|
